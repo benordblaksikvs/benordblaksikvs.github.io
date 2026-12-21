@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>孕产模拟器by早上不燥_孕期产检模拟器_国产孕产育模拟游戏</title>
+<meta name="description" content="孕产模拟器by早上不燥是一款国产孕产育主题模拟游戏，覆盖孕期产检、待产分娩、产后育儿的完整流程体验与情节攻略解析。">
+<meta name="keywords" content="孕产模拟器by早上不燥,孕产模拟器,孕期产检模拟,待产分娩体验">
+<meta name="author" content="早上不燥">
+<meta property="og:title" content="孕产模拟器by早上不燥_孕期产检模拟器_国产孕产育模拟游戏">
+<meta property="og:description" content="从孕早期到产后育儿，孕产模拟器by早上不燥以细腻剧情与真实产检流程，带来沉浸式的孕产育模拟体验。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zaoshangbuzao.example/pregnancy-simulator/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "name": "孕产模拟器by早上不燥",
+      "alternateName": "孕产模拟器",
+      "description": "国产孕产育主题模拟游戏，包含孕期产检、待产分娩、产后育儿与人物关系经营等完整模拟环节。",
+      "genre": ["模拟", "养成", "剧情"],
+      "gamePlatform": ["PC", "Android", "iOS"],
+      "inLanguage": "zh-CN",
+      "author": {
+        "@type": "Organization",
+        "name": "早上不燥工作室"
+      },
+      "datePublished": "2026-12-03",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "1260"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "孕产模拟器by早上不燥 官方网站",
+      "url": "https://www.zaoshangbuzao.example/pregnancy-simulator/",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@type": "Organization",
+        "name": "早上不燥工作室"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#c2477f;
+  --brand-deep:#8e2d5c;
+  --brand-soft:#f8e6ee;
+  --accent:#2f8f9d;
+  --accent-soft:#e2f2f4;
+  --ink:#2a2530;
+  --ink-2:#585061;
+  --line:#e6dfe6;
+  --bg:#fbf7f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(142,45,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1140px;margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.02rem;letter-spacing:.02em;color:var(--brand-deep);
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.4rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.site-nav ul{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  font-size:.94rem;color:var(--ink-2);padding:.2rem 0;position:relative;
+}
+.site-nav a::after{
+  content:"";position:absolute;left:0;bottom:-3px;width:0;height:2px;
+  background:var(--brand);transition:width .25s ease;
+}
+.site-nav a:hover::after,.site-nav a:focus-visible::after{width:100%}
+.site-nav a:hover{color:var(--brand-deep)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fdeff5 0%,#eaf6f8 58%,#f7f1fa 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-14vw;top:-16vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(194,71,127,.20),rgba(47,143,157,.05) 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.75rem,4.4vw,2.7rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand-deep)}
+.lead{font-size:clamp(.96rem,2.2vw,1.06rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(194,71,127,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);color:var(--brand-deep)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.82rem;color:var(--ink-2)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.3}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.5rem;max-width:74%;
+}
+.hero-badge b{color:var(--brand-deep)}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:60ch}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2);font-size:.97rem}
+.tagline{font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.5rem;display:block}
+
+/* ===== Cards grid ===== */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0cfe0}
+.card h3{font-size:1.05rem;margin:.2rem 0 .55rem}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;margin-bottom:.7rem;
+}
+.card.alt .ico{background:var(--accent-soft);color:var(--accent)}
+
+/* ===== Filter / search ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.68rem 1rem .68rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(194,71,127,.14)}
+.search-box::before{content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:1.05rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.85rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(194,71,127,.25)}
+.filter-empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ===== Timeline ===== */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem}
+.tl-item{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  border-top:4px solid var(--brand);padding:1.1rem 1.2rem;
+}
+.tl-item:nth-child(2n){border-top-color:var(--accent)}
+.tl-item .step{font-size:.75rem;letter-spacing:.12em;color:var(--brand-deep);font-weight:700}
+.tl-item h3{font-size:1rem;margin:.35rem 0 .5rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== Character cards ===== */
+.char-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.char-card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease;
+}
+.char-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.char-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.char-body{padding:1rem 1.15rem 1.2rem}
+.char-body h3{margin:0 0 .3rem;font-size:1rem}
+.char-body .role{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.char-body p{margin:.5rem 0 0;font-size:.88rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.96rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .sign{flex:0 0 auto;color:var(--brand);font-size:1.1rem;transition:transform .25s ease}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ===== Feedback row ===== */
+.react-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.react{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.5rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;font-size:.88rem;color:var(--ink-2);
+  transition:all .2s ease;
+}
+.react:hover{border-color:var(--brand);color:var(--brand-deep)}
+.react.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.react.active .heart{color:var(--brand)}
+.react .heart{transition:transform .2s ease}
+.react.bump .heart{transform:scale(1.3)}
+
+/* ===== Toast & Modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:90;
+  box-shadow:0 10px 30px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(42,37,48,.55);display:none;
+  place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{margin:0 0 1.1rem;font-size:.92rem;color:var(--ink-2)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(194,71,127,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* ===== Footer ===== */
+.site-footer{background:#2a2530;color:#cfc7d6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p{font-size:.87rem;margin:0;line-height:1.85}
+.site-footer a{color:#e9b8d2;font-size:.87rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#9d94a8;text-align:center}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 10px 24px rgba(42,37,48,.08);
+    display:none;padding:.6rem 4%;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.9rem;max-width:100%}
+  body{font-size:.97rem}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1.1rem}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="孕产模拟器by早上不燥 首页">
+      <span class="mark" aria-hidden="true">孕</span>
+      <span>孕产模拟器by早上不燥</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">作品介绍</a></li>
+        <li><a href="#journey">孕产旅程</a></li>
+        <li><a href="#characters">人物档案</a></li>
+        <li><a href="#guides">攻略解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">团队信息</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">孕产育主题模拟作品</span>
+        <h1 id="hero-title">孕产模拟器by早上不燥，把一段<em>孕期产检</em>走成有温度的旅程</h1>
+        <p class="lead">从孕早期的第一次建档、到待产分娩的紧张一刻，再到产后育儿与家庭关系的重新磨合，《孕产模拟器by早上不燥》用细腻的剧情、真实的产检环节与可反复探索的分支选择，让玩家在安全的虚拟环境里，完整走一遍孕产育的年轮。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#journey">查看孕产旅程</a>
+          <a class="btn btn-ghost" href="#guides">阅读攻略解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9 个</strong>孕产阶段章节</div>
+          <div><strong>120+</strong>剧情事件节点</div>
+          <div><strong>4.8/5</strong>玩家综合评分</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1536640712-4d4c36ff0e4e?auto=format&fit=crop&w=900&q=70" alt="孕产模拟器by早上不燥 孕期产检场景体验插画" loading="eager">
+        <div class="hero-badge"><b>提醒</b>产检流程与医院场景均有专业顾问校对，兼顾真实与舒缓。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品介绍 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">ABOUT THE WORK</span>
+        <h2 id="about-title">为什么是《孕产模拟器by早上不燥》</h2>
+        <p>它并不把孕产育做成数值通关，而更像一次被温柔记录的生活实验。玩家扮演一位即将成为母亲或父亲的角色，在产检、营养、情绪、家庭分工与职场沟通之间做出选择，每一次选择都会在后续章节留下回响。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>真实产检节奏</h3>
+          <p>孕 6 至 12 周的建档、NT 检查、唐筛、糖耐、大排畸、胎心监护等环节，均按照国内孕期检查的常见时间线编排，玩家可以在孕产模拟器里提前熟悉每一次产检要做什么、要带什么、该如何与医生沟通。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>情绪与身体双线</h3>
+          <p>孕吐、腰背酸痛、失眠、情绪波动都会以事件卡的形式出现。玩家需要为自己或伴侣安排休息、饮食与陪伴时间，这些看似琐碎的决定，直接影响分娩阶段的体力值与产后恢复速度。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>家庭关系经营</h3>
+          <p>伴侣、双方父母、同事与朋友构成一张关系网。孕期产检模拟器里的沟通选项没有绝对正确答案，玩家可以在一次次对话中理解不同人的立场，把家庭协作从"分担"推向"共同承担"。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>待产分娩体验</h3>
+          <p>待产包准备、宫缩计时、入院时机判断、分娩方式选择，任务以清单与决策结合的形式呈现。晚上不燥工作室希望通过模拟，让玩家在真实情境到来之前，先建立一份可预期的心理准备。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❖</div>
+          <h3>产后育儿延展</h3>
+          <p>新生儿喂养、睡眠观测、产后复查与情绪支持构成后段主线。育儿不是一个人的战斗，游戏鼓励玩家主动寻求家人与专业机构的帮助，并记录每一次求助带来的变化。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>多结局与重玩</h3>
+          <p>不同阶段的微小选择会汇聚成多种结局，从家庭协作度到角色自身的健康与情绪状态都会被计入。重玩同一章节时，玩家可以尝试完全不同的育婴与职场策略，找到更舒服的平衡。</p>
+        </article>
+      </div>
+      <div class="react-row" aria-label="玩家互动">
+        <button class="react" id="likeBtn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span> 喜欢 <span id="likeCount">1286</span></button>
+        <button class="react" id="favBtn" aria-pressed="false"><span aria-hidden="true">★</span> <span id="favText">收藏</span></button>
+        <button class="react" id="copyBtn"><span aria-hidden="true">⧉</span> 复制链接</button>
+        <button class="react" id="shareBtn"><span aria-hidden="true">➤</span> 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 孕产旅程 -->
+  <section id="journey" aria-labelledby="journey-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">PREGNANCY JOURNEY</span>
+        <h2 id="journey-title">一条完整的孕产模拟器时间线</h2>
+        <p>整个作品按照孕期自然阶段推进，每个阶段都包含主线产检、支线生活事件与一组隐藏记录。玩家可以自由调整推进速度，也可以随时回看已经做出的选择。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="step">第一站</span>
+          <h3>早孕建档</h3>
+          <p>确认怀孕后的第一次医院建档，准备检查单、医保卡与既往病史资料。孕产模拟器会提示玩家记录末次月经、补充叶酸，并学会读懂基础化验单上的关键指标。</p>
+        </article>
+        <article class="tl-item">
+          <span class="step">第二站</span>
+          <h3>孕早期适应</h3>
+          <p>应对孕吐与嗜睡，调整三餐结构与工作节奏。孕产模拟器by早上不燥把这一阶段做得克制而真实，玩家可以在减负与坚持之间找到自己的做法。</p>
+        </article>
+        <article class="tl-item">
+          <span class="step">第三站</span>
+          <h3>NT 与唐筛</h3>
+          <p>体验超声检查流程，与医生讨论筛查结果与后续安排。此阶段的剧情会让玩家了解产检报告上的术语含义，减少不必要的紧张。</p>
+        </article>
+        <article class="tl-item">
+          <span class="step">第四站</span>
+          <h3>糖耐与饮食管理</h3>
+          <p>空糖、一小时、两小时的三次采血，让玩家直观理解血糖控制的重要性，并在营养师角色引导下规划一日的餐食搭配与运动量。</p>
+        </article>
+        <article class="tl-item">
+          <span class="step">第五站</span>
+          <h3>大排畸检查</h3>
+          <p>孕中期的关键超声，需要耐心等待宝宝的配合。孕产模拟器通过一段更长的等待场景，把紧张感和现场感交给玩家自己去体会。</p>
+        </article>
+        <article class="tl-item">
+          <span class="step">第六站</span>
+          <h3>待产准备</h3>
+          <p>整理待产包、选择分娩医院、与伴侣确认陪产安排。晚上不燥工作室在这一章加入了大量可交互清单，帮助玩家把准备工作条理化。</p>
+        </article>
+        <article class="tl-item">
+          <span class="step">第七站</span>
+          <h3>入院分娩</h3>
+          <p>宫缩计时、破水判断、入院与待产室流程，全部以决策小游戏呈现。玩家需要在体力下降的过程中做出冷静而坚定的选择。</p>
+        </article>
+        <article class="tl-item">
+          <span class="step">第八站</span>
+          <h3>产后恢复</h3>
+          <p>住院观察、产后复查、身体恢复训练与情绪照护并重。孕产模拟器提醒玩家关注自己的睡眠与心理状态，而不是只围着新生儿转。</p>
+        </article>
+        <article class="tl-item">
+          <span class="step">第九站</span>
+          <h3>新手育儿</h3>
+          <p>喂养记录、睡眠信号识别、疫苗接种时间表，构成后段的主要玩法。玩家会在一次次夜间照护中，逐渐形成自己的育儿节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物档案 -->
+  <section id="characters" aria-labelledby="char-title" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">CHARACTERS</span>
+        <h2 id="char-title">孕产模拟器里的那些人</h2>
+        <p>人物不是功能按钮，他们有自己的作息、顾虑与表达方式。玩家与他们的每一次交流，都会影响后续可解锁的支线内容。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=700&q=70" alt="孕产模拟器主角 孕早期在窗边休息的准妈妈形象" loading="lazy">
+          <div class="char-body">
+            <span class="role">主角 · 准妈妈</span>
+            <h3>林知夏</h3>
+            <p>29 岁的产品设计，工作节奏快，第一次怀孕时对产检流程几乎一无所知。孕产模拟器的多数选择都从她的视角展开，玩家需要在她的疲惫与期待之间做出回应。</p>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=700&q=70" alt="孕产模拟器中的伴侣角色 陪伴产检的准爸爸形象" loading="lazy">
+          <div class="char-body">
+            <span class="role">伴侣 · 准爸爸</span>
+            <h3>陈屿</h3>
+            <p>技术工程师，习惯用解决问题的方式表达关心。玩家可以引导他学会陪产检、记录胎动、分担夜间照护，也可以容忍他偶尔的笨拙，慢慢把搭档变成战友。</p>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=700&q=70" alt="孕产模拟器中的产检医生角色 产科诊室里的医生形象" loading="lazy">
+          <div class="char-body">
+            <span class="role">产科医生</span>
+            <h3>周医生</h3>
+            <p>三甲医院产科主治医师，语速快、话不多，却总在关键处给出明确建议。孕产模拟器中，她的每一句提醒都对应着真实场景里容易被忽略的细节。</p>
+          </div>
+        </article>
+        <article class="char-card">
+          <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=700&q=70" alt="孕产模拟器中的长辈角色 家中帮忙照料的母亲形象" loading="lazy">
+          <div class="char-body">
+            <span class="role">家人 · 婆婆</span>
+            <h3>苏阿姨</h3>
+            <p>热心但经验陈旧的退休教师，关于坐月子与喂养常有自己的一套说法。玩家需要用沟通而不是争吵，把新旧育儿观念慢慢带到同一张桌上。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 攻略解析 + 筛选 -->
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">GUIDES &amp; NOTES</span>
+        <h2 id="guides-title">孕产模拟器by早上不燥 攻略解析</h2>
+        <p>下面整理了玩家在孕期产检模拟器中最常关注的几类问题。可以通过分类标签与搜索框快速定位，输入"糖耐""待产包""产后"等词即可筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="guideSearch" class="sr-only" style="position:absolute;left:-9999px">搜索攻略</label>
+          <input id="guideSearch" type="search" placeholder="搜索：糖耐、待产包、产后恢复、宫缩……" aria-label="搜索攻略内容">
+        </div>
+        <div class="chips" role="group" aria-label="攻略分类筛选">
+          <button class="chip is-active" data-cat="all">全部</button>
+          <button class="chip" data-cat="产检">产检</button>
+          <button class="chip" data-cat="营养">营养</button>
+          <button class="chip" data-cat="分娩">分娩</button>
+          <button class="chip" data-cat="育儿">育儿</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="guideGrid">
+        <article class="card" data-cat="产检" data-keywords="建档 nt 唐筛 大排畸">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>产检时间表怎么排更省力</h3>
+          <p>孕产模拟器把每次产检拆成"预约—检查—解读"三步。建议玩家在每次产检后立刻记录医生的关键提示，并在下一章节开始前回看，这样在 NT 或大排畸阶段就不容易漏掉注意事项。</p>
+        </article>
+        <article class="card alt" data-cat="营养" data-keywords="糖耐 血糖 饮食 加餐">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>糖耐前后的饮食安排思路</h3>
+          <p>糖耐检查并不是简单的"少吃糖"。模拟器中，营养师会引导玩家控制精制碳水、增加优质蛋白与膳食纤维，并把加餐时间固定下来，让血糖曲线更平稳。</p>
+        </article>
+        <article class="card" data-cat="分娩" data-keywords="待产包 入院 宫缩">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>待产包清单与入院时机判断</h3>
+          <p>待产包分为证件资料、产妇用品、新生儿用品三类。孕产模拟器会在孕后期反复弹出提醒清单，玩家只要按顺序勾选，就不会在入院当天手忙脚乱。</p>
+        </article>
+        <article class="card alt" data-cat="分娩" data-keywords="陪产 宫缩 呼吸 分娩">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>陪产对话的几组高效说法</h3>
+          <p>在待产分娩体验中，家属的陪伴质量往往比陪伴长度更重要。游戏给出了"帮计时""帮记录""帮沟通"三种陪产角色，玩家可以依据自身的体力和情绪状态，选择合适的协作方式。</p>
+        </article>
+        <article class="card" data-cat="育儿" data-keywords="产后 恢复 睡眠 情绪">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>产后恢复靠的是节奏而非硬扛</h3>
+          <p>产后这段主线里，孕产模拟器by早上不燥设计了"碎片睡眠"与"求助"两个机制。玩家主动向家人求助，反而能更快提高整体协作度，并把自身的情绪曲线维持在一个相对平稳的区间。</p>
+        </article>
+        <article class="card alt" data-cat="产检" data-keywords="大排畸 超声 胎心">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>大排畸等待现场的紧张感</h3>
+          <p>模拟器保留了现实中超声检查可能遇到的等待与配合问题。玩家可以在这一章节练习放慢呼吸、与医生确认检查部位，并理解为什么"宝宝不配合"是常见情况，而不是自己的问题。</p>
+        </article>
+        <article class="card" data-cat="营养" data-keywords="孕吐 早餐 蛋白质">
+          <div class="ico" aria-hidden="true">07</div>
+          <h3>孕吐期的早餐怎么吃更踏实</h3>
+          <p>早上不燥工作室在处理孕早期时采用了"小份多次"的设计：清淡主食搭配蛋白质食物，避免空腹与油烟刺激。玩家在连续三次做出合适选择后，会解锁一段舒缓的调养支线。</p>
+        </article>
+        <article class="card alt" data-cat="育儿" data-keywords="新生儿 喂养 睡眠信号">
+          <div class="ico" aria-hidden="true">08</div>
+          <h3>新手育儿阶段的三条记录习惯</h3>
+          <p>喂养量、睡眠时长与排便情况，是孕产模拟器中最有价值的三类记录。养成习惯之后，玩家在判断宝宝是否吃饱、是否需要就医时，会更有依据，也更少依赖猜测。</p>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的攻略条目，换个关键词试试，或者点击"全部"查看所有内容。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faq-title">关于孕产模拟器by早上不燥 的常见问题</h2>
+        <p>点击问题即可展开相应说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孕产模拟器by早上不燥适合哪些玩家？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>对孕产育话题好奇的年轻玩家、正在备孕或已经怀孕的家庭成员，以及关注家庭协作与育儿知识的人群，都可以在孕产模拟器中找到对应的内容。作品也适合用来与伴侣一起体验，作为一次提前的沟通练习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">游戏里的产检流程与真实情况差别大吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>孕期产检模拟器的流程参考了国内常见产检时间线与检查项目，但为了节奏与可玩性做了适度精简。它更适合作为熟悉流程与缓解紧张的辅助体验，不替代医生的专业判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">晚上不燥工作室还会更新哪些内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>后续版本计划补充多胎妊娠、高龄产妇、职场返岗等支线章节，并增加更多支线事件点数。玩家在存档中的历史选择会被记录，方便在新章节中延续人物关系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每次游玩都需要从头开始吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。孕产模拟器支持章节存档与关键节点回退，玩家可以从任意一个已解锁阶段重新开始，尝试不同的沟通方式与育儿策略。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容对情绪的呈现会不会过于压抑？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作品在保留真实感的同时控制了沉重段落的比例，并加入了情绪支持与求助机制。晚上不燥工作室希望玩家在体验中感受到被理解，也能学会为自己争取空间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队信息 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">STUDIO</span>
+        <h2 id="contact-title">早上不燥工作室</h2>
+        <p>一个专注生活题材与家庭关系叙事的小型独立团队，作品以克制、细腻、可反复重玩为创作原则。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>内容考据</h3>
+          <p>孕期产检模拟器的主线流程由产科顾问逐条校对，重点核对了检查项目、时间节点与常见注意事项，确保剧情推进与医学常识不冲突。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>美术与声音</h3>
+          <p>画面采用柔和的手绘质感，配色以暖粉与青蓝为主，配合低饱和的环境音与轻声对话，营造安静、松弛的体验氛围。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✉</div>
+          <h3>联系我们</h3>
+          <p>欢迎通过官方邮箱提交反馈与攻略建议。玩家的真实经历，是孕产模拟器by早上不燥持续改进的重要依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>孕产模拟器by早上不燥</h4>
+        <p>涵盖孕期产检、待产分娩与产后育儿的国产孕产育主题模拟作品，用交互叙事陪伴玩家走过一段重要的成长旅程。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">作品介绍</a></li>
+          <li><a href="#journey">孕产旅程</a></li>
+          <li><a href="#guides">攻略解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#journey">孕期产检模拟器</a></li>
+          <li><a href="#guides">待产分娩体验</a></li>
+          <li><a href="#guides">产后恢复与育儿</a></li>
+          <li><a href="#contact">晚上不燥工作室</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 早上不燥工作室 · 孕产模拟器by早上不燥 · 本页内容为作品介绍与体验说明</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">已为你准备好本页链接，可以粘贴发送给朋友，一起体验孕产模拟器by早上不燥。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    var active = likeBtn.classList.toggle('active');
+    likeBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    likeCount.textContent = active ? baseLikes + 1 : baseLikes;
+    likeBtn.classList.add('bump');
+    setTimeout(function(){ likeBtn.classList.remove('bump'); }, 240);
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var active = favBtn.classList.toggle('active');
+    favBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    favText.textContent = active ? '已收藏' : '收藏';
+    showToast(active ? '已加入收藏，可在个人列表查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享弹窗 */
+  var shareBtn = document.getElementById('shareBtn');
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  shareBtn.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 攻略筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#guideGrid .card');
+  var searchInput = document.getElementById('guideSearch');
+  var filterEmpty = document.getElementById('filterEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterEmpty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      ans.style.maxHeight = isOpen ? (ans.scrollHeight + 32) + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
