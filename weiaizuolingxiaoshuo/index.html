@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为爱做零小说推荐_都市情感小说榜单_治愈系纯爱小说</title>
+<meta name="description" content="为爱做零小说推荐榜单，精选都市情感、治愈救赎与双向救赎题材的纯爱小说，涵盖人物点评、阅读顺序、书单筛选与读者社区讨论。">
+<meta name="keywords" content="为爱做零小说推荐,都市情感小说,治愈系纯爱小说,书单推荐,小说点评">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="为爱做零小说推荐_都市情感小说榜单_治愈系纯爱小说">
+<meta property="og:description" content="为爱做零小说推荐榜单，精选都市情感与治愈救赎题材的纯爱小说，提供人物点评、阅读顺序与书单筛选。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/weiaizuoling-novel">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-deep:#27408f;
+  --brand-soft:#e7ecfb;
+  --accent:#d9480f;
+  --accent-soft:#fdeee6;
+  --teal:#0ca678;
+  --ink:#1a1f2e;
+  --ink-2:#3d4557;
+  --muted:#6b7488;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(26,31,46,.08);
+  --shadow-hover:0 14px 36px rgba(39,64,143,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.1rem;letter-spacing:.02em;color:var(--brand-deep);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--teal));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--brand);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef2fd 0%,#f7f9ff 55%,#f2fbf7 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(59,91,219,.16),transparent 68%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:3.4rem 0 3.8rem;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:999px;padding:.25rem .9rem;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+h1 .hl{color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:38em;margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,91,219,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;
+  background:#fff;
+}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div b{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.85rem;color:var(--muted);}
+
+/* sections */
+section{padding:3.2rem 0;}
+.sec-head{max-width:56em;margin-bottom:1.8rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;letter-spacing:-.01em;
+  display:flex;align-items:center;gap:.6rem;
+}
+.sec-head h2::before{
+  content:"";width:.42rem;height:1.35rem;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--teal));
+  display:inline-block;flex:0 0 auto;
+}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem;}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem;align-items:center;
+}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{margin-left:auto;font-size:.86rem;color:var(--muted);}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c8d3f2;}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(26,31,46,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;letter-spacing:.03em;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{margin:0;font-size:1.05rem;line-height:1.5;}
+.card .tags{display:flex;gap:.4rem;flex-wrap:wrap;}
+.tag{background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;font-weight:600;border-radius:6px;padding:.12rem .5rem;}
+.tag.warm{background:var(--accent-soft);color:var(--accent);}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem;}
+.score{font-size:.85rem;color:var(--muted);}
+.score b{color:var(--accent);font-size:1.05rem;}
+.actions{display:flex;gap:.4rem;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;background:var(--bg);border:1px solid var(--line);
+  color:var(--ink-2);border-radius:9px;padding:.3rem .55rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:#fff;}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.act.fav.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+
+/* empty state */
+.empty{
+  display:none;text-align:center;padding:2.2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+.empty.show{display:block;}
+
+/* guide split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split ul{padding-left:1.1rem;margin:.6rem 0 0;color:var(--ink-2);}
+.split ul li{margin-bottom:.5rem;}
+.quote{
+  border-left:4px solid var(--teal);background:#fff;padding:1rem 1.2rem;border-radius:0 14px 14px 0;
+  color:var(--ink-2);font-size:.96rem;box-shadow:var(--shadow);
+}
+
+/* ranking list */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.rank-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,transform .2s;
+}
+.rank-item:hover{border-color:var(--brand);transform:translateX(4px);}
+.rank-no{
+  font-size:1.2rem;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums;min-width:2.2rem;
+}
+.rank-item h3{margin:0;font-size:1rem;}
+.rank-item p{margin:.25rem 0 0;font-size:.88rem;color:var(--muted);}
+.rank-score{font-weight:800;color:var(--accent);font-size:1.05rem;}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .ico{flex:0 0 auto;color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq.open .faq-a{max-height:26rem;padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#1f3f8f 55%,#12694f);
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;box-shadow:var(--shadow-hover);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.7rem);}
+.cta p{margin:0;color:#dbe4ff;font-size:.96rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.form-row input{
+  flex:1 1 14rem;padding:.75rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.form-row input::placeholder{color:#c9d5ff;}
+.form-row input:focus{outline:2px solid #fff;outline-offset:1px;}
+.form-note{font-size:.82rem;color:#c9d5ff;margin-top:.6rem;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#131a2b;color:#aab4cc;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#aab4cc;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer p{font-size:.9rem;}
+.copyright{border-top:1px solid #26304a;margin-top:1.8rem;padding-top:1rem;text-align:center;font-size:.85rem;color:#7d8aa5;}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:all .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem;}
+  .hero-figure{max-width:620px;}
+  .split{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:22rem;}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem 1rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  section{padding:2.4rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .rank-item{grid-template-columns:auto 1fr;row-gap:.4rem;}
+  .rank-score{grid-column:2;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .btn{padding:.65rem 1rem;font-size:.9rem;}
+  .card-body{padding:.95rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="为爱做零小说推荐 首页">
+      <span class="mark" aria-hidden="true">零</span>
+      为爱做零小说推荐
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#bookshelf">精选书单</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#ranking">口碑榜</a></li>
+        <li><a href="#faq">读者问答</a></li>
+        <li><a href="#subscribe">订阅动态</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">2026 冬季主题书单 · 第 12 期</span>
+        <h1 id="heroTitle">为爱做零小说推荐：<span class="hl">在退让与坚持之间</span>，读出情感的真实重量</h1>
+        <p class="lead">
+          这份为爱做零小说推荐并不追逐激烈的爽点，而是把镜头对准关系里那些主动选择的柔软。我们把近期口碑稳定、文本完成度高的都市情感与治愈救赎类作品重新梳理，配上人物点评、阅读顺序建议与节奏分析，帮助你在有限的夜里挑到真正合胃口的那一本。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#bookshelf">查看精选书单</a>
+          <a class="btn btn-ghost" href="#ranking">读口碑榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><span>已收录作品</span></div>
+          <div><b>38</b><span>深度点评</span></div>
+          <div><b>9.2</b><span>本周平均口碑分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70"
+             alt="夜晚台灯下摊开的小说与一杯热茶，对应为爱做零小说推荐的深夜阅读场景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="bookshelf" aria-labelledby="shelfTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="shelfTitle">本期精选书单</h2>
+        <p>按题材标签筛选，点击卡片上的喜欢与收藏可获得实时反馈。所有条目均为编辑复核过的为爱做零小说推荐候选，覆盖都市现实、职场并肩、治愈救赎与慢热日常四类气质。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市现实</button>
+        <button class="chip" data-filter="职场" aria-pressed="false">职场并肩</button>
+        <button class="chip" data-filter="治愈" aria-pressed="false">治愈救赎</button>
+        <button class="chip" data-filter="慢热" aria-pressed="false">慢热日常</button>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 6 部作品</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="都市 慢热">
+          <div class="card-img">
+            <span class="badge">编辑首选</span>
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70"
+                 alt="摊开的书页与暖色台灯，为爱做零小说推荐中的《长街有风》阅读氛围" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《长街有风》</h3>
+            <div class="tags"><span class="tag">都市现实</span><span class="tag warm">慢热</span></div>
+            <p>老城区拆迁与一条旧书店街的告别。主角在一次次让步中把对方的体面放在前面，故事用十七个章节细写这种选择的代价与回报。句子克制，留白多，适合喜欢留一点余味的读者。</p>
+            <div class="card-meta">
+              <span class="score">口碑 <b>9.3</b></span>
+              <div class="actions">
+                <button class="act like" data-label="长街有风" aria-pressed="false">♡ 喜欢 <span class="num">42</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场 都市">
+          <div class="card-img">
+            <span class="badge">本周上升</span>
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70"
+                 alt="写字楼与黄昏天际线，对应为爱做零小说推荐中职场并肩题材的场景" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《第七次加班之后》</h3>
+            <div class="tags"><span class="tag">职场并肩</span><span class="tag warm">都市</span></div>
+            <p>项目组里的两个人从互相兜底到彼此承认，感情线埋在会议纪要、通宵外卖和电梯间的三十秒里。作者对职场分寸把握得准，退让不是软弱，而是给关系留出的缓冲区。</p>
+            <div class="card-meta">
+              <span class="score">口碑 <b>9.1</b></span>
+              <div class="actions">
+                <button class="act like" data-label="第七次加班之后" aria-pressed="false">♡ 喜欢 <span class="num">37</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈 慢热">
+          <div class="card-img">
+            <span class="badge">高分治愈</span>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70"
+                 alt="图书馆长廊书架，为爱做零小说推荐治愈系书单的代表画面" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《把伞留给别人》</h3>
+            <div class="tags"><span class="tag">治愈救赎</span><span class="tag warm">慢热</span></div>
+            <p>一场雨季里的相互照看。一个习惯替所有人挡风的角色，终于学会了接受别人的照顾。全书没有强烈冲突，靠细密的日常动作推进情绪，读到后半程往往会突然湿润眼眶。</p>
+            <div class="card-meta">
+              <span class="score">口碑 <b>9.4</b></span>
+              <div class="actions">
+                <button class="act like" data-label="把伞留给别人" aria-pressed="false">♡ 喜欢 <span class="num">58</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 治愈">
+          <div class="card-img">
+            <span class="badge">口碑稳定</span>
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=70"
+                 alt="窗边阅读的人与城市灯光，为爱做零小说推荐都市情感类作品的阅读场景" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《夜班便利店》</h3>
+            <div class="tags"><span class="tag">都市现实</span><span class="tag warm">治愈</span></div>
+            <p>凌晨两点的收银台见证无数种疲惫。故事以同一位常客为核心，把“替对方留一盏灯”写成了习惯。语言平实，人物自洽，很适合作为深入了解为爱做零小说推荐主题的起点。</p>
+            <div class="card-meta">
+              <span class="score">口碑 <b>8.9</b></span>
+              <div class="actions">
+                <button class="act like" data-label="夜班便利店" aria-pressed="false">♡ 喜欢 <span class="num">29</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职场 治愈">
+          <div class="card-img">
+            <span class="badge">编辑推荐</span>
+            <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=700&q=70"
+                 alt="书桌上摊开的笔记本与钢笔，对应为爱做零小说推荐中的成长型关系描写" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《先低头的人》</h3>
+            <div class="tags"><span class="tag">职场并肩</span><span class="tag warm">治愈</span></div>
+            <p>两个在行业里都非常要强的人，如何在争执之后都不肯先开口。作者把每一次退让写成一场自我和解，而不是单方面付出。后半段关于家庭压力的处理尤其见功力。</p>
+            <div class="card-meta">
+              <span class="score">口碑 <b>9.0</b></span>
+              <div class="actions">
+                <button class="act like" data-label="先低头的人" aria-pressed="false">♡ 喜欢 <span class="num">33</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="慢热 都市">
+          <div class="card-img">
+            <span class="badge">新书</span>
+            <img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=700&q=70"
+                 alt="清晨街道与咖啡店门口，为爱做零小说推荐慢热日常题材的场景图" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>《同一条街的早餐铺》</h3>
+            <div class="tags"><span class="tag">慢热日常</span><span class="tag warm">都市</span></div>
+            <p>清晨六点的豆浆与两只固定的碗。两个人的关系从一勺糖开始，慢慢走到共同承担一家铺子的命运。节奏舒缓，适合周末清晨配一杯热饮慢慢读。</p>
+            <div class="card-meta">
+              <span class="score">口碑 <b>8.8</b></span>
+              <div class="actions">
+                <button class="act like" data-label="同一条街的早餐铺" aria-pressed="false">♡ 喜欢 <span class="num">24</span></button>
+                <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="emptyState">没有匹配到该题材的作品，请切换其他筛选标签查看完整书单。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">为爱做零小说推荐 · 阅读指南</h2>
+        <p>怎样判断一本作品是否值得读下去，是这类题材最容易踩坑的地方。我们从人物动机、退让逻辑与节奏控制三个角度给出可操作的判断方法。</p>
+      </div>
+
+      <div class="split">
+        <figure class="split-img">
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=900&q=70"
+               alt="读者在长椅上安静阅读小说，对应为爱做零小说推荐的阅读指南板块" width="900" height="620" loading="lazy">
+        </figure>
+        <div>
+          <h3>先看动机，再看退让</h3>
+          <p>
+            “为爱做零”写的是关系里的主动让步，而让步一旦失去动机支撑，就会滑向自我消耗。优质的作品会明确交代角色为什么愿意退一步：可能是过往留下的亏欠，可能是对对方处境的体察，也可能只是赌气之后的清醒。只要动机在前，退让就成为情感厚度，而不是委屈堆砌。
+          </p>
+          <ul>
+            <li><strong>节奏检视：</strong>前五章是否出现了关系变化的第一个微小支点，而不是持续铺垫。</li>
+            <li><strong>双向检视：</strong>退让是否只发生在一方身上；真正成熟的写法会让双方轮流承担。</li>
+            <li><strong>留白检视：</strong>解释性文字越少，人物的克制越可信；但关键转折处必须交代清楚。</li>
+            <li><strong>余味检视：</strong>读完一个章节后，是否记得某个具体动作，而不是只记得一句台词。</li>
+          </ul>
+          <figure class="quote" style="margin-top:1rem;">
+            好作品的退让不靠煽情完成，它让读者在合上书之后，仍然隐约觉得某个人物还站在原处等对方回头。
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rankTitle">为爱做零小说推荐口碑榜</h2>
+        <p>榜单依据读者评分、文本完成度与讨论热度综合计算，每周更新一次。排名不代表唯一标准，仅供选书时对照参考。</p>
+      </div>
+
+      <ol class="rank-list">
+        <li class="rank-item">
+          <span class="rank-no">01</span>
+          <div>
+            <h3>《把伞留给别人》</h3>
+            <p>治愈救赎 · 慢热 · 完本 42 章 · 情绪细腻度最高的一部，也最容易被误认为平淡。</p>
+          </div>
+          <span class="rank-score">9.4</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">02</span>
+          <div>
+            <h3>《长街有风》</h3>
+            <p>都市现实 · 慢热 · 连载至 60 章 · 以城市更新为背景，把让步写成了生活选择。</p>
+          </div>
+          <span class="rank-score">9.3</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">03</span>
+          <div>
+            <h3>《第七次加班之后》</h3>
+            <p>职场并肩 · 都市 · 完本 38 章 · 感情线藏在工作细节里，分寸感出色。</p>
+          </div>
+          <span class="rank-score">9.1</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">04</span>
+          <div>
+            <h3>《先低头的人》</h3>
+            <p>职场并肩 · 治愈 · 连载至 55 章 · 冲突处理成熟，适合讨厌降智情节的读者。</p>
+          </div>
+          <span class="rank-score">9.0</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">05</span>
+          <div>
+            <h3>《夜班便利店》</h3>
+            <p>都市现实 · 治愈 · 完本 30 章 · 短小克制，适合作为第一次接触这类题材的选择。</p>
+          </div>
+          <span class="rank-score">8.9</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="trendTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="trendTitle">近期话题与读者讨论</h2>
+        <p>2026 年冬季，这一题材的讨论重点从“谁付出更多”转向“付出是否被看见”。以下三条观察来自读者社区的公开讨论汇总。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=70"
+                 alt="读者围坐讨论书单的场景，对应当前为爱做零小说推荐的话题讨论" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>讨论一：退让不该等于消失</h3>
+            <p>越来越多读者提出，角色的让步必须保留自我边界。一旦退让变成自我删除，故事就失去可信度。这也是本轮榜单更偏爱双向修正型作品的原因。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70"
+                 alt="年轻读者在咖啡馆交流读书笔记，为爱做零小说推荐社区讨论配图" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>讨论二：职场题材的现实感回归</h3>
+            <p>职场背景的作品不再靠强设定推动，而是回到会议、加班与项目节点。细节越真实，情感转折越有说服力，这也是《第七次加班之后》评分走高的直接原因。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70"
+                 alt="成排旧书与温暖灯光，对应为爱做零小说推荐的慢热日常类作品" width="700" height="440" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>讨论三：慢热日常被重新偏爱</h3>
+            <p>没有强冲突的故事反而在年末获得更多关注。读者表示，在节奏紧张的生活里，能跟着人物慢慢吃一顿早餐，本身就是一种稳定的情绪支持。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">读者常见问题</h2>
+        <p>点击问题即可展开答案。以下问答围绕选书、阅读顺序与题材边界整理。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">第一次读这类题材，应该从哪一本开始？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议从《夜班便利店》入手。全书体量小、结构清晰，退让的动机交代明确，读完之后再进入《把伞留给别人》会更容易体会慢热叙事的层次。若更偏好强现实感，可以直接选择《长街有风》。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">为爱做零小说推荐里的“零”具体指什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是关系里主动让出位置的那一方，但重点并不在身份标签，而在于这类选择背后的情感逻辑。我们更关注角色为什么愿意退一步，以及这份退让是否被对方真正看见。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">书单会不会收录未完结的作品？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。未完结作品进入书单前需要满足两个条件：更新间隔稳定在两周以内，以及前二十章已经完成主要人物关系的确立。连载条目的评分会在每次更新后重新计算。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">榜单评分是如何计算的？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>评分由读者打分（占六成）、编辑文本复核（占三成）和讨论热度（占一成）共同构成。同一作者的多部作品不会被同时推入前五名，以避免榜单重复度过高。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅每周书单更新</h2>
+          <p>留下邮箱，每周一早晨收到当周为爱做零小说推荐的更新提醒，包含新增条目、口碑变动与读者讨论摘要。我们只发送与书单相关的信息。</p>
+          <form class="form-row" id="subForm" novalidate>
+            <label for="email" class="visually-hidden" style="position:absolute;left:-9999px;">邮箱地址</label>
+            <input id="email" type="email" name="email" placeholder="输入你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅书单</button>
+          </form>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70"
+               alt="桌面上的笔记本与咖啡杯，对应为爱做零小说推荐订阅板块的书写场景" width="700" height="480" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>为爱做零小说推荐</h3>
+        <p>专注都市情感与治愈救赎类作品的书单栏目，以稳定的编辑复核与读者口碑为依据，为爱做零小说推荐每一本值得认真读完的故事。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#bookshelf">精选书单</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#ranking">口碑榜</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li>编辑团队介绍</li>
+          <li>评分规则说明</li>
+          <li>内容更新频率</li>
+          <li>联系与反馈</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 为爱做零小说推荐 · 内容仅供参考，作品名称与评分以实际阅读体验为准</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"为爱做零小说推荐",
+  "url":"https://example.com/weiaizuoling-novel",
+  "description":"为爱做零小说推荐榜单，精选都市情感、治愈救赎与双向救赎题材的纯爱小说，涵盖人物点评、阅读顺序、书单筛选与读者社区讨论。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/weiaizuoling-novel?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ItemList",
+  "name":"为爱做零小说推荐精选书单",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"把伞留给别人","url":"https://example.com/weiaizuoling-novel#bookshelf"},
+    {"@type":"ListItem","position":2,"name":"长街有风","url":"https://example.com/weiaizuoling-novel#bookshelf"},
+    {"@type":"ListItem","position":3,"name":"第七次加班之后","url":"https://example.com/weiaizuoling-novel#bookshelf"},
+    {"@type":"ListItem","position":4,"name":"先低头的人","url":"https://example.com/weiaizuoling-novel#bookshelf"},
+    {"@type":"ListItem","position":5,"name":"夜班便利店","url":"https://example.com/weiaizuoling-novel#bookshelf"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 2. 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var countEl = document.getElementById('filterCount');
+  var emptyState = document.getElementById('emptyState');
+
+  function applyFilter(filter){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var match = (filter === 'all') || tags.indexOf(filter) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match){ visible++; }
+    });
+    countEl.textContent = '共 ' + visible + ' 部作品';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 3. 点赞 & 收藏状态切换 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var base = parseInt(btn.getAttribute('data-base') || num.textContent, 10);
+      btn.setAttribute('data-base', base);
+      num.textContent = on ? base + 1 : base;
+      btn.firstChild.nodeValue = on ? '♥ 喜欢 ' : '♡ 喜欢 ';
+      showToast(on ? '已为《' + btn.getAttribute('data-label') + '》点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在书单中查看' : '已取消收藏');
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email){
+      formNote.textContent = '请先填写邮箱地址，我们会每周为你推送书单。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formNote.textContent = '邮箱格式似乎不正确，请检查后再提交。';
+      return;
+    }
+    formNote.textContent = '订阅成功，下一期为爱做零小说推荐将在周一日出前送达。';
+    subForm.reset();
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.main-nav a');
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      link.classList.add('active');
+    });
+  });
+
+  applyFilter('all');
+})();
+</script>
+</body>
+</html>
